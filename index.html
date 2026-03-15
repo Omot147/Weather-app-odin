@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="weather.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⛅ Weather App</h1>
+            <p class="subtitle">Get weather information for any city</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="mt-text" placeholder="Enter city name..." class="input-field">
+                <button id="mt-btn" class="search-btn">Search</button>
+            </div>
+        </div>
+
+        <div class="weather-card" id="weatherCard" style="display: none;">
+            <div class="city-header">
+                <h2 class="city"></h2>
+            </div>
+            
+            <div class="weather-main">
+                <div class="temperature-section">
+                    <span class="temperature" id="temp"></span>
+                    <span class="condition" id="condition"></span>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span class="detail-label">Feels Like</span>
+                    <span class="detail-value" id="feelsLike"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Humidity</span>
+                    <span class="detail-value" id="humidity"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Wind Speed</span>
+                    <span class="detail-value" id="windSpeed"></span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Pressure</span>
+                    <span class="detail-value" id="pressure"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="error-message" id="errorMsg" style="display: none;"></div>
+    </div>
+
+    <script src="weather.js"></script>
+</body>
+</html>
